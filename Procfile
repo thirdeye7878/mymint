@@ -1,1 +1,1 @@
-worker: python mymints_bot.py
+worker: python mymint.py
